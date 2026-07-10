@@ -1,0 +1,309 @@
+/* ============================================
+   WEATHERPRO - ANIMATIONS
+   Auteur : HOUNYEGLE Moriac
+   ============================================ */
+
+/* ============================================
+   ANIMATIONS DE BASE
+   ============================================ */
+
+/* Apparition depuis le bas */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apparition depuis le haut */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apparition simple */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* Zoom entrée */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Rotation */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* Pulsation */
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50%       { transform: scale(1.05); opacity: 0.8; }
+}
+
+/* Flottement */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-10px); }
+}
+
+/* Brillance */
+@keyframes shimmer {
+    0%   { background-position: -200% center; }
+    100% { background-position: 200% center; }
+}
+
+/* Glissement depuis la droite */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Glissement depuis la gauche */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Rebond */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    30%       { transform: translateY(-15px); }
+    60%       { transform: translateY(-7px); }
+}
+
+/* Onde (pour boutons) */
+@keyframes ripple {
+    from {
+        transform: scale(0);
+        opacity: 1;
+    }
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* ============================================
+   ANIMATIONS MÉTÉO SPÉCIFIQUES
+   ============================================ */
+
+/* Pluie */
+@keyframes rain {
+    0%   { transform: translateY(-10px); opacity: 0; }
+    50%  { opacity: 1; }
+    100% { transform: translateY(10px); opacity: 0; }
+}
+
+/* Soleil qui tourne */
+@keyframes sunRotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* Nuage qui flotte */
+@keyframes cloudFloat {
+    0%, 100% { transform: translateX(0); }
+    50%       { transform: translateX(8px); }
+}
+
+/* Éclair */
+@keyframes lightning {
+    0%, 90%, 100% { opacity: 1; }
+    95%            { opacity: 0.2; }
+}
+
+/* Neige */
+@keyframes snow {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 0;
+    }
+    50% { opacity: 1; }
+    100% {
+        transform: translateY(10px) rotate(180deg);
+        opacity: 0;
+    }
+}
+
+/* ============================================
+   CLASSES UTILITAIRES D'ANIMATION
+   ============================================ */
+
+/* Apparition au chargement - Header */
+header {
+    animation: fadeInDown 0.6s ease both;
+}
+
+/* Apparition - Météo actuelle */
+.current-weather {
+    animation: fadeInUp 0.7s ease 0.1s both;
+}
+
+/* Apparition - Section prévisions */
+.forecast-section {
+    animation: fadeInUp 0.7s ease 0.2s both;
+}
+
+/* Apparition - Footer */
+footer {
+    animation: fadeInUp 0.7s ease 0.3s both;
+}
+
+/* Icône météo flottante */
+#weatherIcon {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Température - zoom à l'arrivée */
+.temp-container {
+    animation: zoomIn 0.5s ease both;
+}
+
+/* Cards de détail - apparition décalée */
+.detail-card:nth-child(1) { animation: fadeInUp 0.5s ease 0.1s both; }
+.detail-card:nth-child(2) { animation: fadeInUp 0.5s ease 0.2s both; }
+.detail-card:nth-child(3) { animation: fadeInUp 0.5s ease 0.3s both; }
+.detail-card:nth-child(4) { animation: fadeInUp 0.5s ease 0.4s both; }
+
+/* Cards prévisions - apparition décalée */
+.forecast-card:nth-child(1) { animation: fadeInUp 0.4s ease 0.1s both; }
+.forecast-card:nth-child(2) { animation: fadeInUp 0.4s ease 0.2s both; }
+.forecast-card:nth-child(3) { animation: fadeInUp 0.4s ease 0.3s both; }
+.forecast-card:nth-child(4) { animation: fadeInUp 0.4s ease 0.4s both; }
+.forecast-card:nth-child(5) { animation: fadeInUp 0.4s ease 0.5s both; }
+
+/* Logo - bounce à l'arrivée */
+.logo i {
+    animation: bounce 1s ease 0.5s both;
+}
+
+/* Résultats de recherche */
+.result-item {
+    animation: slideInRight 0.3s ease both;
+}
+
+/* Chips populaires */
+.popular-chip {
+    animation: fadeIn 0.3s ease both;
+}
+
+/* ============================================
+   CLASSE .animate - Déclenchée par JS
+   ============================================ */
+
+/* Quand JS ajoute la classe .animate */
+.animate-fadeInUp {
+    animation: fadeInUp 0.6s ease both;
+}
+
+.animate-fadeIn {
+    animation: fadeIn 0.4s ease both;
+}
+
+.animate-zoomIn {
+    animation: zoomIn 0.4s ease both;
+}
+
+.animate-slideInRight {
+    animation: slideInRight 0.4s ease both;
+}
+
+.animate-pulse {
+    animation: pulse 2s ease infinite;
+}
+
+/* ============================================
+   SKELETON LOADING (effet chargement)
+   ============================================ */
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        var(--card-bg) 25%,
+        var(--glass-border) 50%,
+        var(--card-bg) 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: var(--radius-sm);
+    color: transparent !important;
+}
+
+.skeleton * {
+    visibility: hidden;
+}
+
+/* ============================================
+   TRANSITIONS HOVER GLOBALES
+   ============================================ */
+
+/* Tous les boutons */
+button {
+    transition: var(--transition);
+}
+
+button:active {
+    transform: scale(0.95) !important;
+}
+
+/* Toutes les cards */
+.detail-card,
+.forecast-card,
+.popular-chip,
+.result-item {
+    transition: var(--transition);
+}
+
+/* ============================================
+   RESPONSIVE - Réduire animations sur mobile
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 480px) {
+    #weatherIcon {
+        animation: none;
+    }
+
+    .detail-card,
+    .forecast-card {
+        animation-delay: 0s !important;
+    }
+}

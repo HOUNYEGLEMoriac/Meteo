@@ -1,0 +1,166 @@
+/* ============================================
+   WEATHERPRO - THEMES
+   Auteur : HOUNYEGLE Moriac
+   ============================================ */
+
+/* ===== MODE SOMBRE (Défaut) ===== */
+:root {
+    /* Couleurs de base */
+    --bg-color: #0f172a;
+    --bg-secondary: #1e293b;
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --card-bg-solid: #1e293b;
+    --card-hover: rgba(30, 41, 59, 0.9);
+
+    /* Textes */
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --text-light: #64748b;
+
+    /* Accent / Couleurs vives */
+    --accent: #38bdf8;
+    --accent-dark: #0284c7;
+    --accent-light: #7dd3fc;
+    --accent-glow: rgba(56, 189, 248, 0.2);
+
+    /* Bordures & Ombres */
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-border-hover: rgba(56, 189, 248, 0.4);
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.3);
+    --shadow-accent: 0 8px 25px rgba(56, 189, 248, 0.15);
+
+    /* Glassmorphism */
+    --glass-bg: rgba(15, 23, 42, 0.6);
+    --blur: blur(16px);
+
+    /* Couleurs météo */
+    --color-hot: #f97316;
+    --color-cold: #60a5fa;
+    --color-rain: #6366f1;
+    --color-sun: #fbbf24;
+    --color-wind: #34d399;
+    --color-pressure: #a78bfa;
+
+    /* Gradient background */
+    --bg-gradient: linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #1e1b4b 50%,
+        #0f172a 100%
+    );
+
+    /* UI Elements */
+    --input-bg: rgba(30, 41, 59, 0.8);
+    --scrollbar-track: #1e293b;
+    --scrollbar-thumb: #334155;
+    --scrollbar-thumb-hover: #38bdf8;
+
+    /* Toast */
+    --toast-bg: #1e293b;
+    --toast-success: #10b981;
+    --toast-error: #ef4444;
+    --toast-info: #38bdf8;
+
+    /* Transitions */
+    --transition: all 0.3s ease;
+    --transition-fast: all 0.15s ease;
+    --transition-slow: all 0.5s ease;
+
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+    --radius-full: 9999px;
+
+    /* Font */
+    --font-main: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== MODE CLAIR ===== */
+[data-theme="light"] {
+    /* Couleurs de base */
+    --bg-color: #f0f9ff;
+    --bg-secondary: #e0f2fe;
+    --card-bg: rgba(255, 255, 255, 0.85);
+    --card-bg-solid: #ffffff;
+    --card-hover: rgba(255, 255, 255, 0.95);
+
+    /* Textes */
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --text-light: #94a3b8;
+
+    /* Accent */
+    --accent: #0284c7;
+    --accent-dark: #0369a1;
+    --accent-light: #38bdf8;
+    --accent-glow: rgba(2, 132, 199, 0.15);
+
+    /* Bordures & Ombres */
+    --glass-border: rgba(0, 0, 0, 0.06);
+    --glass-border-hover: rgba(2, 132, 199, 0.4);
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.06);
+    --shadow-accent: 0 8px 25px rgba(2, 132, 199, 0.15);
+
+    /* Glassmorphism */
+    --glass-bg: rgba(240, 249, 255, 0.7);
+    --blur: blur(16px);
+
+    /* Gradient background */
+    --bg-gradient: linear-gradient(
+        135deg,
+        #e0f2fe 0%,
+        #f0f9ff 50%,
+        #dbeafe 100%
+    );
+
+    /* UI Elements */
+    --input-bg: rgba(255, 255, 255, 0.9);
+    --scrollbar-track: #e2e8f0;
+    --scrollbar-thumb: #94a3b8;
+    --scrollbar-thumb-hover: #0284c7;
+
+    /* Toast */
+    --toast-bg: #ffffff;
+}
+
+/* ===== SCROLLBAR CUSTOM ===== */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+    border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: var(--radius-full);
+    transition: var(--transition);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover);
+}
+
+/* ===== SÉLECTION DE TEXTE ===== */
+::selection {
+    background: var(--accent);
+    color: white;
+}
+
+/* ===== TRANSITION GLOBALE THÈME ===== */
+*,
+*::before,
+*::after {
+    transition: 
+        background-color 0.4s ease,
+        border-color 0.4s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+}
